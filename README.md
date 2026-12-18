@@ -1,16 +1,26 @@
-## Hi there 👋
+.𖥔 ݁ ˖ I just love John Lennon so much <3 ⋆‧°𓏲ּ𝄢
 
-<!--
-**TillThereWasYou/TillThereWasYou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+                  𓆝 𓆟 𓆞
 
-Here are some ideas to get you started:
+"One day you'll look to see I've gone
+For tomorrow may rain, so I'll follow the sun
+Some day you'll know I was the one
+But tomorrow may rain, so
+I'll follow the sun"
+— I'll Follow The Sun, The Beatles !
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+                ────୨ৎ────
+
+"I hate the way that even though you know you're wrong
+You say you're right
+I hate the books you read and all your friends
+Your music's shite it keeps me up all night, up all night"
+— Married With Children, oasis !
+
+             ⏔⏔⏔ ᛝ ♡ ᛝ ⏔⏔⏔
+
+"And in her eyes, you see nothing
+No sign of love behind the tears
+Cried for no one
+A love that should have lasted years"
+— For No One, The Beatles !
