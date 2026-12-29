@@ -25,7 +25,7 @@
 </tr>
 </table>
 
-<img src="https://media.tenor.com/xNKUjOiVploAAAAi/cat.gif" width="1000">
+<img src="https://media.tenor.com/xNKUjOiVploAAAAi/cat.gif" width="500">
 
 <img src="https://media.tenor.com/lK7y4-31P6kAAAAi/border-dollcore.gif" width="1000">
 
