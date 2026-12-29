@@ -19,6 +19,11 @@
 
   <h3> Welcome to my profile !</h3>
   <p>♡I love The Beatles and Britpop♡</p>
+  <p>mclennon shipper btw</p>
+  
+  <h3>Here they are ( ˃` ⩌ ´˂ ) ⤵︎</h3>  
+
+<img src="https://media1.tenor.com/m/LKkWrxl-9BoAAAAd/mclennon-john-lennon.gif" width="1000">  
 
 <img src="https://media1.tenor.com/m/4AK_EUBsnE8AAAAC/piano-graphics.gif" width="1000">
 
