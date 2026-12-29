@@ -1,32 +1,9 @@
+<p align="center">
+  <img src="(https://tenor.com/bmeSx.gif)" width="50">
 .𖥔 ݁ ˖ I just love John Lennon so much <3 ⋆‧°𓏲ּ𝄢
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31eraxu2cjzzufie4hx7uggfs4bi)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&duration=4500&pause=250&color=F7C0D0&width=435&lines=Ho+sbagliato+tante+volte+ormai;Che+lo+do+gi%C3%A0;Che+oggi+quasi+certamente;Sto+sbagliando+su+di+te;Ma+una+volta+in+pi%C3%B9;Che+cosa+pu%C3%B2+campiare+nella+vita+mia;Accettare+questo+strano+appuntamento;E+stata+una+pazzia)](https://git.io/typing-svg)
 
-                  𓆝 𓆟 𓆞
-![image alt](https://github.com/TillThereWasYou/TillThereWasYou/blob/6f570b74cf0a2a45fef288e4bd21f1b291135421/howcutejohnny.jpg)
-                  𓆝 𓆟 𓆞
+    <img src="[URL_GIF](https://tenor.com/bmeSx.gif)" width="50">
+</p>
 
-"One day you'll look to see I've gone
-For tomorrow may rain, so I'll follow the sun
-Some day you'll know I was the one
-But tomorrow may rain, so
-I'll follow the sun"
-— I'll Follow The Sun, The Beatles !
-
-                ────୨ৎ────
-![image alt](https://github.com/TillThereWasYou/TillThereWasYou/blob/6f570b74cf0a2a45fef288e4bd21f1b291135421/johnnyhehehhe.jpg)
-                ────୨ৎ────
-
-"I hate the way that even though you know you're wrong
-You say you're right
-I hate the books you read and all your friends
-Your music's shite it keeps me up all night, up all night"
-— Married With Children, oasis !
-
-             ⏔⏔⏔ ᛝ ♡ ᛝ ⏔⏔⏔
-![image alt](https://github.com/TillThereWasYou/TillThereWasYou/blob/6f570b74cf0a2a45fef288e4bd21f1b291135421/miauujohnnloookssssoooooooooooohandsomeeeee.jpg)
-             ⏔⏔⏔ ᛝ ♡ ᛝ ⏔⏔⏔
-
-"And in her eyes, you see nothing
-No sign of love behind the tears
-Cried for no one
-A love that should have lasted years"
-— For No One, The Beatles !
