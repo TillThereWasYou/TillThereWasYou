@@ -1,5 +1,6 @@
 <p align="center">
   <img src="https://tenor.com/bmeSx.gif" width="50">
+  
 .𖥔 ݁ ˖ I just love John Lennon so much <3 ⋆‧°𓏲ּ𝄢
   
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31eraxu2cjzzufie4hx7uggfs4bi)
