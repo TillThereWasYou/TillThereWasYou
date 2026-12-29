@@ -30,7 +30,6 @@
 
   <img src="https://i.pinimg.com/736x/d7/6a/17/d76a17608e9562db8796e02ecbacf3e6.jpg" width="150">
   <img src="https://i.pinimg.com/736x/8b/1f/39/8b1f39427b2ab181843cc0e20aa970d8.jpg" width="150">
-  <img src="https://i.pinimg.com/736x/8b/f5/ee/8bf5ee34149c4cba02590eb46427e580.jpg" width="150">
 
 <img src="https://media.tenor.com/xNKUjOiVploAAAAi/cat.gif" width="500">
 
