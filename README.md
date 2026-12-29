@@ -2,7 +2,7 @@
 
 <img src="https://media.tenor.com/lK7y4-31P6kAAAAi/border-dollcore.gif" width="1000">
 
-.𖥔 ݁ ˖ I just love John Lennon so much <3 ⋆‧°𓏲ּ𝄢
+<h3>.𖥔 ݁ ˖ I just love John Lennon so much <3 ⋆‧°𓏲ּ𝄢<h3>
 
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31eraxu2cjzzufie4hx7uggfs4bi&count=1&header=0&time=0&logo=0&duration=1&explicit=0&accent_color=f7c0d0ff&logo_color=f7c0d0ff)
 
@@ -21,6 +21,16 @@
   <p>♡I love The Beatles and Britpop♡</p>
 
 <img src="https://media1.tenor.com/m/4AK_EUBsnE8AAAAC/piano-graphics.gif" width="1000">
+
+<h3>⋆˚࿔Little Johnny's Museum <3!۶ৎ<h3>
+
+ <img src="https://i.pinimg.com/736x/25/e3/3e/25e33e9a7aa12ba5dc826135ed904a82.jpg" width="150">
+  <img src="https://i.pinimg.com/736x/d6/ac/13/d6ac13c76b47fecaa670c1e4af4f24d9.jpg" width="150">
+  <img src="https://i.pinimg.com/736x/24/86/58/248658107d264e9fdf9b4530da51d789.jpg" width="150">
+
+  <img src="https://i.pinimg.com/736x/d7/6a/17/d76a17608e9562db8796e02ecbacf3e6.jpg" width="150">
+  <img src="https://i.pinimg.com/736x/8b/1f/39/8b1f39427b2ab181843cc0e20aa970d8.jpg" width="150">
+  <img src="https://i.pinimg.com/736x/8b/f5/ee/8bf5ee34149c4cba02590eb46427e580.jpg" width="150">
 
 <img src="https://media.tenor.com/xNKUjOiVploAAAAi/cat.gif" width="500">
 
