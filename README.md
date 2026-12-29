@@ -20,6 +20,8 @@
   <h3> Welcome to my profile !</h3>
   <p>♡I love The Beatles and Britpop♡</p>
 
+<img src="https://media1.tenor.com/m/4AK_EUBsnE8AAAAC/piano-graphics.gif" width="1000">
+
 <img src="https://media.tenor.com/xNKUjOiVploAAAAi/cat.gif" width="500">
 
 <img src="https://media.tenor.com/lK7y4-31P6kAAAAi/border-dollcore.gif" width="1000">
