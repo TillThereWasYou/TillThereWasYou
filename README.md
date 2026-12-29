@@ -25,7 +25,7 @@
   
 <img src="https://img.wattpad.com/81eadbf66c3549840f8a0cc2707cfcaab8b307a9/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f776174747061642d6d656469612d736572766963652f53746f7279496d6167652f3732373969486f344337485959673d3d2d3437343933383233332e313465383336306166623931313863303235383630343830353631332e676966" width="900">
 
-<img src="https://media.tenor.com/LFRlS8TNL08AAAAi/cute-kawaii.gif" width="100">
+<img src="https://media.tenor.com/QpjvU-DUe50AAAAi/scuba-cat.gif" width="100">
 
 <img src="https://media1.tenor.com/m/4AK_EUBsnE8AAAAC/piano-graphics.gif" width="1000">
 
