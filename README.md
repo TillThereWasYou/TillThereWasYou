@@ -9,21 +9,14 @@
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&duration=4500&pause=250&color=F7C0D0&width=435&lines=Ho+sbagliato+tante+volte+ormai;Che+lo+do+gi%C3%A0;Che+oggi+quasi+certamente;Sto+sbagliando+su+di+te;Ma+una+volta+in+pi%C3%B9;Che+cosa+pu%C3%B2+campiare+nella+vita+mia;Accettare+questo+strano+appuntamento;E+stata+una+pazzia" alt="Typing SVG" /></a>
 
-<table>
-<tr>
-<td>
-<img src="https://media.tenor.com/0J1LmyhK_9EAAAAi/nekomimiyu-mii.gif" width="60">
-</td>
+ <img src="https://media.tenor.com/0J1LmyhK_9EAAAAi/nekomimiyu-mii.gif"
+       width="100" align="left">
 
-<td align="center">
-♡ Welcome to my profile ♡
-</td>
+  <img src="https://media.tenor.com/tqAilWxPvyIAAAAi/morango.gif"
+       width="100" align="right">
 
-<td>
-<img src="https://media.tenor.com/tqAilWxPvyIAAAAi/morango.gif" width="60">
-</td>
-</tr>
-</table>
+  <h3> Welcome to my profile !</h3>
+  <p>♡I love The Beatles and Britpop♡</p>
 
 <img src="https://media.tenor.com/xNKUjOiVploAAAAi/cat.gif" width="500">
 
