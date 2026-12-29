@@ -1,6 +1,8 @@
 <img src="https://media.tenor.com/lK7y4-31P6kAAAAi/border-dollcore.gif" width="1000">
-  
+
+<p align="center">
 .𖥔 ݁ ˖ I just love John Lennon so much <3 ⋆‧°𓏲ּ𝄢
+</p>
   
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31eraxu2cjzzufie4hx7uggfs4bi&count=1&header=0&time=0&logo=0&duration=1&explicit=0&accent_color=f7c0d0ff&logo_color=f7c0d0ff)
   
