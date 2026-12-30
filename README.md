@@ -43,13 +43,13 @@
 <img src="https://media1.tenor.com/m/4AK_EUBsnE8AAAAC/piano-graphics.gif" width="1000">
 
   <h3>Thx me later ( • ᴗ - ) ~♡ !</h3>
-  
-<a href="https://www.wattpad.com/story/348812084-stolen-kisses-%E2%9E%B3-mclennon">
-  <img src="https://64.media.tumblr.com/2458f3f676aa3ef79553d7fc3c6457ef/tumblr_osdz09vQTh1w2j5nao1_400.gif" width="150">
-</a>
 
 <a href="https://www.wattpad.com/story/168605854-forgive-us-%E2%9E%B3-mclennon">
   <img src="https://media.tenor.com/zQIm8ujdEyQAAAAM/the-beatles-cute.gif" width="150">
+</a>
+
+<a href="https://www.wattpad.com/story/348812084-stolen-kisses-%E2%9E%B3-mclennon">
+  <img src="https://64.media.tumblr.com/2458f3f676aa3ef79553d7fc3c6457ef/tumblr_osdz09vQTh1w2j5nao1_400.gif" width="150">
 </a>
 
 <a href="https://www.wattpad.com/story/376702582-forgive-me-%E2%9E%B3-mclennon">
