@@ -49,11 +49,11 @@
 </a>
 
 <a href="https://www.wattpad.com/story/168605854-forgive-us-%E2%9E%B3-mclennon">
-  <img src="https://media.tenor.com/X05DNwfXdDgAAAAM/paul-mc-cartney-john-lennon.gif" width="150">
+  <img src="https://media.tenor.com/zQIm8ujdEyQAAAAM/the-beatles-cute.gif" width="150">
 </a>
 
 <a href="https://www.wattpad.com/story/376702582-forgive-me-%E2%9E%B3-mclennon">
-  <img src="https://i.pinimg.com/originals/9d/43/5b/9d435b69f35ad9375f973311fa411d07.gif" width="150">
+  <img src="https://media.tenor.com/C-aKUsjWiOoAAAAM/the-beatles-paul-mccartney.gif" width="150">
 </a>
 
 <img src="https://media.tenor.com/lK7y4-31P6kAAAAi/border-dollcore.gif" width="1000">
