@@ -40,6 +40,22 @@
 
 <img src="https://media.tenor.com/xNKUjOiVploAAAAi/cat.gif" width="500">
 
+<img src="https://media1.tenor.com/m/4AK_EUBsnE8AAAAC/piano-graphics.gif" width="1000">
+
+  <h3>Thx me later ( • ᴗ - ) ~♡ !</h3>
+  
+<a href="https://www.wattpad.com/story/348812084-stolen-kisses-%E2%9E%B3-mclennon">
+  <img src="https://media.tenor.com/178RSx3z8YcAAAAM/paul-mc-cartney-john-lennon.gif" width="150">
+</a>
+
+<a href="https://www.wattpad.com/story/168605854-forgive-us-%E2%9E%B3-mclennon">
+  <img src="https://media.tenor.com/X05DNwfXdDgAAAAM/paul-mc-cartney-john-lennon.gif" width="150">
+</a>
+
+<a href="https://www.wattpad.com/story/376702582-forgive-me-%E2%9E%B3-mclennon">
+  <img src="https://i.pinimg.com/originals/9d/43/5b/9d435b69f35ad9375f973311fa411d07.gif" width="150">
+</a>
+
 <img src="https://media.tenor.com/lK7y4-31P6kAAAAi/border-dollcore.gif" width="1000">
 
 </div>
