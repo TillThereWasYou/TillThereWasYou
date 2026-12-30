@@ -44,7 +44,7 @@
 
   <h3>Thx me later ( • ᴗ - ) ~♡ !</h3>
   
-<a href="https://www.wattpad.com/story/348812084-stolen-kisses-%E2%9E%B3-mclennon">
+<a href="https://i.pinimg.com/originals/0f/f5/9e/0ff59e29f48393f24a635102de65e5da.gif">
   <img src="https://media.tenor.com/178RSx3z8YcAAAAM/paul-mc-cartney-john-lennon.gif" width="150">
 </a>
 
